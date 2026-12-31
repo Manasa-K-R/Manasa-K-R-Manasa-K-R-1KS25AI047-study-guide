@@ -1,0 +1,1 @@
+# Manasa-K-R-Manasa-K-R-1KS25AI047-study-guide
